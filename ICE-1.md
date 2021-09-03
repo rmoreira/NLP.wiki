@@ -1,1 +1,1 @@
-Welcome to the csce5290-ice-1 wiki!
+Welcome to the CSCE5290 NLP wiki for Rafael Alves Moreira!
